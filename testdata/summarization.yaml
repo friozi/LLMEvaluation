@@ -1,0 +1,25 @@
+# Cases for test_summarization.py
+# `text` is the original text sent to the model to summarize; the
+# SummarizationMetric compares this text with the generated summary
+# (coverage + faithfulness).
+- id: summarization_industrial_revolution
+  text: >-
+    The Industrial Revolution began in England in the late 18th century
+    and spread across the world throughout the 19th century. It
+    transformed manufacturing processes, which used to be artisanal and
+    done by hand, into mechanized processes carried out in factories. The
+    invention of the steam engine was one of the main drivers of this
+    transformation, enabling the use of mechanical energy on an
+    industrial scale. This period brought enormous social changes,
+    including accelerated urbanization and the rise of the industrial
+    working class.
+
+- id: summarization_photosynthesis
+  text: >-
+    Photosynthesis is the process by which plants, algae, and some
+    bacteria convert light energy into chemical energy. This process
+    occurs mainly in leaves, inside structures called chloroplasts, which
+    contain a green pigment called chlorophyll. During photosynthesis,
+    carbon dioxide and water are converted into glucose and oxygen, using
+    energy from sunlight. The oxygen released is essential for the
+    respiration of most living things on the planet.

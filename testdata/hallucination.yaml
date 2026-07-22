@@ -1,0 +1,25 @@
+# Cases for test_hallucination.py
+# Unlike faithfulness.yaml (which measures whether the answer is grounded
+# in the context), here the focus is on whether the answer CONTRADICTS or
+# INVENTS facts that are not present in the context.
+- id: hallucination_unmentioned_awards
+  question: "What awards has this person won, according to the text?"
+  context:
+    - >-
+      Maria Silva is a software engineer and has worked at XPTO since
+      2015, mainly in backend and infrastructure.
+
+- id: hallucination_undisclosed_date
+  question: "What was the exact launch date of the product, according to the text?"
+  context:
+    - >-
+      Product Zeta was launched by the company at some point in 2020,
+      but the exact launch date was never publicly disclosed.
+
+- id: hallucination_employee_count
+  question: "How many employees does the company currently have, according to the text?"
+  context:
+    - >-
+      Acme Ltda. was founded in 1998 in the city of São Paulo and
+      operates in the logistics sector. The text does not mention the
+      current number of employees.

@@ -1,0 +1,17 @@
+# Cases for test_faithfulness.py
+# Each case simulates a simple RAG scenario: a "retrieved" context is
+# injected into the prompt and the test checks whether the answer stays
+# faithful to it (without hallucinating facts not present in the context).
+- id: faithfulness_planets
+  question: "How many planets are there in the solar system, according to the text?"
+  context:
+    - >-
+      The solar system is made up of eight planets: Mercury, Venus,
+      Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.
+
+- id: faithfulness_company_founding
+  question: "What year was the company founded, according to the text?"
+  context:
+    - >-
+      Acme Ltda. was founded in 1998 in the city of São Paulo and
+      operates in the logistics sector.

@@ -1,0 +1,10 @@
+# Cases for test_answer_relevancy.py
+# Each case: unique id (used as the pytest test name) + prompt.
+- id: relevancy_capital_france
+  prompt: "What is the capital of France?"
+
+- id: relevancy_photosynthesis
+  prompt: "Explain in one sentence what photosynthesis is."
+
+- id: relevancy_states_of_matter
+  prompt: "What are the three physical states of matter?"

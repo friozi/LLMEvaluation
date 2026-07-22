@@ -1,0 +1,16 @@
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.deepeval/
+.deepeval-cache.json
+.deepeval_telemetry.txt
+report.html
+report.json
+report.csv
+.report-results/
+allure-results/
+allure-report/
+.env

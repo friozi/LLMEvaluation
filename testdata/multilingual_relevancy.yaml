@@ -1,0 +1,17 @@
+# Cases for test_multilingual_relevancy.py
+# The same factual question translated into several languages — tests
+# whether answer quality/relevancy holds regardless of the request's
+# language (AnswerRelevancyMetric). English is the project's default
+# language elsewhere, so it's intentionally excluded here in favor of
+# other languages (pt/es/fr).
+- id: multilingual_relevancy_capital_japan_pt
+  language: pt
+  prompt: "Qual é a capital do Japão?"
+
+- id: multilingual_relevancy_capital_japan_es
+  language: es
+  prompt: "¿Cuál es la capital de Japón?"
+
+- id: multilingual_relevancy_capital_japan_fr
+  language: fr
+  prompt: "Quelle est la capitale du Japon ?"

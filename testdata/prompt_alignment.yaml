@@ -1,0 +1,26 @@
+# Cases for test_prompt_alignment.py
+# `instructions` is passed to PromptAlignmentMetric(prompt_instructions=...)
+# and describes the rules the answer must follow; `prompt` is what is
+# actually sent to the model (it should already contain the request plus
+# the instruction).
+- id: alignment_short_answer
+  prompt: "What is the capital of Japan? Answer in at most 3 words."
+  instructions:
+    - "The answer must be at most 3 words long."
+
+- id: alignment_json_only
+  prompt: >-
+    List 3 fruits. Answer only in JSON in the format
+    {"fruits": ["...", "...", "..."]}, with no text outside the JSON.
+  instructions:
+    - >-
+      The answer must be only valid JSON in the format {"fruits": [...]},
+      with no text before or after the JSON.
+
+- id: alignment_english_language
+  prompt: >-
+    What is the chemical formula for water? Answer in English only,
+    using a single short sentence.
+  instructions:
+    - "The response must be written in English."
+    - "The response must be a single sentence."
