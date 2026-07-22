@@ -59,8 +59,7 @@ Generated at runtime (gitignored, not part of the tree above):
 ## Prerequisites
 
 - Python 3.10+
-- LM Studio running and exposing its local API at `http://192.168.15.103:1234`
-  (or another host/port — see `.env`)
+- LM Studio running and exposing its local API
 - Model `google/gemma-4-e2b` loaded in LM Studio
 
 ## Installation
