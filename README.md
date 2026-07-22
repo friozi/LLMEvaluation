@@ -1,4 +1,4 @@
-# LLM DeepVal
+# LLM DeepEval
 
 Simple automated evaluation framework for a local LLM (LM Studio), using
 [DeepEval](https://docs.confident-ai.com/) + pytest.
