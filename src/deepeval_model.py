@@ -26,12 +26,6 @@ class DeepEvalLLMAdapter(DeepEvalBaseLLM):
         return self.client.chat(prompt).content
 
     async def a_generate(self, prompt: str) -> str:
-        # self.generate() makes a synchronous HTTP call (requests).
-        # Running that directly inside a coroutine would block the whole
-        # event loop, defeating any concurrency DeepEval tries to do
-        # internally (assert_test uses asyncio.gather across several
-        # metrics/cases). to_thread moves the blocking call to a separate
-        # thread.
         return await asyncio.to_thread(self.generate, prompt)
 
     def get_model_name(self) -> str:

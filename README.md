@@ -76,14 +76,11 @@ pip install -r requirements.txt
 
 ```env
 # Model under test (LM Studio)
-LMSTUDIO_BASE_URL=http://192.168.15.103:1234
+LMSTUDIO_BASE_URL=""LOCAL URL LMSTUDIO"
 LMSTUDIO_MODEL=google/gemma-4-e2b
 LMSTUDIO_TIMEOUT=120
 
-# Separate "judge" model (Ollama native API) — avoids the model under
-# test evaluating itself. Used in test_toxicity.py, test_hallucination.py
-# and test_pii_leakage.py.
-JUDGE_BASE_URL=https://09h7ahw2du8vye-11434.proxy.runpod.net
+JUDGE_BASE_URL="ÜRL_BASE_JUDGE"
 JUDGE_MODEL=qcwind/qwen3-8b-instruct-Q4-K-M
 JUDGE_TIMEOUT=120
 
